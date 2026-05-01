@@ -1,0 +1,50 @@
+newmtl Square1Mtl
+Material Color
+Ka 0.91575 0.618686 0.0253713
+Kd 0.91575 0.618686 0.0253713
+Ks 0.0574588 0.0388195 0.00159192 
+
+d 1
+
+Ns 0
+
+map_Ka Square1_diff.png
+map_Kd Square1_diff.png
+map_d Square1_diff.png
+
+map_Bump Square1_nmap.png
+
+newmtl Ramp1Mtl
+Material Color
+Ka 0.124741 0.113921 0.121986
+Kd 0.124741 0.113921 0.121986
+Ks 0.00538098 0.00491424 0.00526213 
+
+d 1
+
+Ns 0
+
+map_Ka Ramp1_diff.png
+map_Kd Ramp1_diff.png
+map_d Ramp1_diff.png
+
+map_Bump Ramp1_nmap.png
+
+map_Ns Ramp1_spec.png
+
+newmtl Square14Mtl
+Material Color
+Ka 0.940601 0.940601 0.940601
+Kd 0.940601 0.940601 0.940601
+Ks 0.0590181 0.0590181 0.0590181 
+
+d 1
+
+Ns 0
+
+map_Ka Square1_diff.png
+map_Kd Square1_diff.png
+map_d Square1_diff.png
+
+map_Bump Square1_nmap.png
+
